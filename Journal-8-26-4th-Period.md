@@ -1,0 +1,1 @@
+Computer science is the science of computers. It's the study of their language and how they preform the commands you give them. We learn CS to embellish the work we make. To make the finished product more polished. CS will help my finished products in the future look a little better.
