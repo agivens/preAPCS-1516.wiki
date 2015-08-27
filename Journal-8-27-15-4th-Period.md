@@ -1,0 +1,1 @@
+A commandline is the line you type commands on. A commandline is good to know where you are in a code. To create files in GNU/Linux you type "ls", then the name, add a dot, and add the type of file you want after the dot. For example, if you wanted to create a text file named hello, you would type "ls hello.txt". To edit files in GNU/Linux, you type
