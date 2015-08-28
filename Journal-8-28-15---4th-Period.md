@@ -1,0 +1,1 @@
+We need to know Linux commands because we have to know the basics before we can learn more complex things. You need to walk before you can run. We combine Linux commands to see how they interact and preform with each other. Certain combinations produce different results.
