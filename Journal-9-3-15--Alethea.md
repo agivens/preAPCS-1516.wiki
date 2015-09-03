@@ -1,0 +1,1 @@
+I expect the expectations on problem solving and writing programs will include using the steps of problem solving. You gave us examples of each step involving applying them in class. This seems like you wouldn't have given examples like that unless you expected us to use the steps in class.
