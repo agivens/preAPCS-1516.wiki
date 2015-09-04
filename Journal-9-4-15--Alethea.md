@@ -1,0 +1,1 @@
+I would use cool colors to make just simple designs for my algorithmic art.
